@@ -1,0 +1,26 @@
+site_name: GPUBox
+site_url: https://<your-username>.github.io/<your-repo>/
+repo_url: https://github.com/<your-username>/<your-repo>
+repo_name: <your-username>/<your-repo>
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - content.code.copy
+nav:
+  - Home: index.md
+  - Quick Start: quickstart.md
+  - Concepts: concepts.md
+  - Architecture: architecture.md
+  - API Reference: api.md
+  - Usage Patterns: usage.md
+  - Save & Restore: save_restore.md
+  - Performance: performance.md
+  - Troubleshooting: troubleshooting.md
+  - FAQ: faq.md
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
